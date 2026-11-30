@@ -18,7 +18,7 @@ I'm Anees, a developer from Kerala, India, passionate about building application
 
 I enjoy working across the frontend and backend, turning ideas into functional applications and continuously improving the way I write code.
 
-Currently developing MalaBars, a full-stack chocolate e-commerce application.
+Developed MalaBars, a full-stack chocolate e-commerce application.
 
 Building backend applications using C#, ASP.NET Core and SQL Server.
 
