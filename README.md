@@ -67,7 +67,7 @@ My goal isn't just to make things work. It's to understand how they're built, wh
       <img src="https://img.shields.io/badge/REST-API-0A7EA4?style=for-the-badge"/><br/>REST API
     </td>
     <td align="center" width="130">
-      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/><br/>Swagger / OpenAPI
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/><br/>Swagger 
     </td>
     <td align="center" width="130">
       <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/><br/>JWT Auth
