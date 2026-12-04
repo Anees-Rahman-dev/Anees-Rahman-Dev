@@ -109,6 +109,7 @@ My goal isn't just to make things work. It's to understand how they're built, wh
   </tr>
 </table>
 
+### DevOps, Cloud & Deployment
 <table align="center">
   <tr>
     <td align="center" width="150">
