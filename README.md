@@ -118,7 +118,11 @@ My goal isn't just to make things work. It's to understand how they're built, wh
       <td align="center" width="150">
       <img src="https://skillicons.dev/icons?i=githubactions" width="48"/><br/>GitHub Actions
     </td>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=aws" width="48"/><br/>AWS
+    </td>
    
+  
   </tr>
 </table>
 
