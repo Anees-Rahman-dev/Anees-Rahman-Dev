@@ -109,6 +109,15 @@ My goal isn't just to make things work. It's to understand how they're built, wh
   </tr>
 </table>
 
+<table align="center">
+  <tr>
+    <td align="center" width="150">
+      <img src="https://skillicons.dev/icons?i=docker" width="48"/><br/>Docker
+    </td>
+  
+  </tr>
+</table>
+
 ### 🛠️ Tools & Workflow
 
 <table align="center">
