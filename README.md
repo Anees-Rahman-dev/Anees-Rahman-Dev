@@ -121,8 +121,12 @@ My goal isn't just to make things work. It's to understand how they're built, wh
     <td align="center" width="150">
       <img src="https://skillicons.dev/icons?i=aws" width="48"/><br/>AWS
     </td>
-   
-  
+     <td align="center" width="150">
+      <img src="https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white" height="48"/><br/>Amazon ECS
+    </td>
+    <td align="center" width="150">
+      <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" height="48"/><br/>Amazon S3
+    </td>
   </tr>
 </table>
 
