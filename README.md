@@ -20,9 +20,9 @@ I enjoy working across the frontend and backend, turning ideas into functional a
 
 Developed MalaBars, a full-stack chocolate e-commerce application.
 
-Building backend applications using C#, ASP.NET Core and SQL Server.
+Building backend applications using C#, ASP.NET Core and SQL Server, PostgreSQL.
 
-Creating responsive interfaces with React and Tailwind CSS.
+Creating responsive interfaces with React, Redux and Tailwind CSS.
 
 Exploring Clean Architecture, API design, authentication and database management.
 
