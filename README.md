@@ -14,7 +14,7 @@
 
 ### 01 / BREIF ABOUT ME
 
-I'm Anees, a developer from Kerala, India, passionate about building applications and understanding the engineering behind them.
+I'm Anees, a developer and being software Engineer from Kerala, India, passionate about building applications and understanding the engineering behind them.
 
 I enjoy working across the frontend and backend, turning ideas into functional applications and continuously improving the way I write code.
 
