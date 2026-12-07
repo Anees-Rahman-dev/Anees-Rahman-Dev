@@ -14,24 +14,15 @@
 
 ### 01 / BREIF ABOUT ME
 
-I'm Anees, a developer and being software Engineer from Kerala, India, passionate about building applications and understanding the engineering behind them.
+Full-stack software engineer from Kerala, India. I turn product ideas into end-to-end web applications while digging into the architecture underneath.
 
-I enjoy working across the frontend and backend, turning ideas into functional applications and continuously improving the way I write code.
+Frontend: React, Redux, Tailwind CSS — responsive UIs built for clarity and state predictability.
 
-Developed MalaBars, a full-stack chocolate e-commerce application.
+Backend & Data: C#, ASP.NET Core, SQL Server, PostgreSQL — structured APIs, auth flows, and relational data modeling.
 
-Building backend applications using C#, ASP.NET Core and SQL Server, PostgreSQL.
+Featured Build: MalaBars, a full-stack e-commerce application spanning UI and backend architecture.
 
-Creating responsive interfaces with React, Redux and Tailwind CSS.
-
-Exploring Clean Architecture, API design, authentication and database management.
-
-Interested in writing maintainable code and understanding real-world software architecture.
-
-My goal isn't just to make things work. It's to understand how they're built, why they work, and how to make them better.
-
-
-> I don't want to just learn how to use a technology. I want to understand why it exists and where it belongs.
+I care less about quick hacks and more about how systems work, where they bend, and how to make them cleaner.
 
 ---
 
