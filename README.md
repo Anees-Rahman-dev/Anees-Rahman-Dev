@@ -14,7 +14,7 @@
 
 ### 01 / BREIF ABOUT ME
 
-Hi Anees Here a Full-stack software engineer from Kerala, India. I turn product ideas into end-to-end web applications while digging into the architecture underneath.
+Hi Anees Here a Full-stack software Developer/Engineer from Kerala, India. I turn product ideas into end-to-end web applications while digging into the architecture underneath.
 
 Frontend: React, Redux, Tailwind CSS — responsive UIs built for clarity and state predictability.
 
