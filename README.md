@@ -29,7 +29,7 @@ I care less about quick hacks and more about how systems work, where they bend, 
 
 ### 02 / TECHNICAL SKILLS
 
-### ⚙️ Backend Development
+###  Backend Development
 
 <table align="center">
   <tr>
@@ -75,7 +75,7 @@ I care less about quick hacks and more about how systems work, where they bend, 
   </tr>
 </table>
 
-### 🎨 Frontend Development
+###  Frontend Development
 
 <table align="center">
   <tr>
@@ -121,7 +121,7 @@ I care less about quick hacks and more about how systems work, where they bend, 
   </tr>
 </table>
 
-### 🛠️ Tools & Workflow
+###  Tools & Workflow
 
 <table align="center">
   <tr>
@@ -146,7 +146,7 @@ I care less about quick hacks and more about how systems work, where they bend, 
   </tr>
 </table>
 
-### 🔗 Distributed Systems & Architecture
+###  Distributed Systems & Architecture
 
 <table align="center">
   <tr>
@@ -170,7 +170,7 @@ I care less about quick hacks and more about how systems work, where they bend, 
   </tr>
 </table>
 
-### 🧠 Productivity & Management
+###  Productivity & Management
 
 <table align="center">
   <tr>
