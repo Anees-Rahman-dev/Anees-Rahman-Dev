@@ -20,6 +20,11 @@ Frontend: React, Redux Toolkit, Tailwind CSS — responsive interfaces built for
 
 Backend & Database: C#, ASP.NET Core, EF Core, SQL Server, PostgreSQL — structured APIs, secure authentication, and relational data modeling.
 
+Architecture & Engineering: Clean Architecture, Microservices, RESTful APIs, and Event-Driven Architecture.
+
+Currently Exploring: Redis, RabbitMQ, YARP, Docker, CI/CD pipelines, and AWS cloud infrastructure.
+
+
 ---
 
 
