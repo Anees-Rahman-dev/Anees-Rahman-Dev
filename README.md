@@ -24,6 +24,10 @@ Architecture & Engineering: Clean Architecture, Microservices, RESTful APIs, and
 
 Currently Exploring: Redis, RabbitMQ, YARP, Docker, CI/CD pipelines, and AWS cloud infrastructure.
 
+Featured Build: MalaBars — a full-stack chocolate e-commerce application spanning frontend and backend development.
+
+Currently Building: Integral — a multi-tenant enterprise SaaS platform focused on scalability, security, and distributed system architecture.
+
 
 ---
 
