@@ -28,6 +28,8 @@ Featured Build: MalaBars — a full-stack chocolate e-commerce application spann
 
 Currently Building: Integral — a multi-tenant enterprise SaaS platform focused on scalability, security, and distributed system architecture.
 
+I care less about quick hacks and more about how systems work, where they bend, and how to make them cleaner, stronger, and more maintainable.
+
 
 ---
 
