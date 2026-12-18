@@ -18,7 +18,7 @@ Hi, Anees here — a Full-Stack Software Developer | Engineer from Kerala, India
 
 Frontend: JavaScript, React, Redux Toolkit, Tailwind CSS — responsive interfaces built for clarity, usability, and predictable state management.
 
-Backend & Database: C#, ASP.NET Core, EF Core, Dapper, SQL Server, PostgreSQL — structured APIs, secure authentication, and relational data modeling.
+Backend & Database: C#, ASP.NET Core, EF Core, ADO.NET, Dapper, SQL Server, PostgreSQL — structured APIs, secure authentication, and relational data modeling.
 
 Architecture & Engineering: Clean Architecture, Microservices, RESTful APIs, and Event-Driven Architecture.
 
