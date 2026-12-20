@@ -6,7 +6,7 @@
 **Turning curiosity into code. Turning code into products.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Anees--Rahman--dev-181717?style=flat-square&logo=github)](https://github.com/Anees-Rahman-dev)
-[![Profile Views](https://komarev.com/ghpvc/?username=Anees-Rahman-dev&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)](https://github.com/Anees-Rahman-dev)
+(https://github.com/Anees-Rahman-dev)
 
 </div>
 
