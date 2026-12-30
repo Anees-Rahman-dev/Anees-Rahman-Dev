@@ -3,7 +3,7 @@
 # ANEES RAHMAN
 ### Being .NET & React Developer · Software Engineer  
 
-**Turning curiosity into code. Turning code into products.**
+**Turning ideas into architecture. Turning architecture into apps.**
 
 
 
