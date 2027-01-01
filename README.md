@@ -1,23 +1,14 @@
  <div align="center">
 
-Hi, I'm Anees — a Full-Stack Software Developer from Kerala, India, passionate about building scalable applications and understanding the architecture behind them.
+Hey, Anees here — a Full-Stack Software Developer with a growing interest in backend engineering, distributed systems, and software architecture.
 
-**Frontend:** React, Redux Toolkit, Tailwind CSS.
+I build with React on the frontend, .NET on the backend, and relational databases at the core.
 
-**Backend & Database:** C#, ASP.NET Core, EF Core, Dapper, SQL Server, PostgreSQL.
+My interests go beyond writing APIs and designing interfaces. I'm interested in how services communicate, how systems scale, how data stays consistent, and how applications remain reliable when things go wrong.
 
-**Software Architecture:** Clean Architecture, Microservices, REST APIs, CQRS.
+Currently building Integral, a multi-tenant microservices-based enterprise platform.
 
-**Exploring:** Redis, RabbitMQ, YARP, Docker, CI/CD and AWS.
-
-**Featured Projects:**
-- **MalaBars** — A full-stack chocolate e-commerce platform.
-- **Integral** — A multi-tenant enterprise management platform built around microservices.
-
-I believe good software isn't just about making things work — it's about making them reliable, maintainable, and meaningful.
-
-
----
+For me, development is not just about writing code. It's about understanding the decisions behind it.
 
 
 ### 02 / TECHNICAL SKILLS
