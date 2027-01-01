@@ -1,33 +1,20 @@
  <div align="center">
 
-# ANEES RAHMAN
-### Being .NET & React Developer · Software Engineer  
+Hi, I'm Anees — a Full-Stack Software Developer from Kerala, India, passionate about building scalable applications and understanding the architecture behind them.
 
-**Turning ideas into architecture. Turning architecture into apps.**
+**Frontend:** React, Redux Toolkit, Tailwind CSS.
 
+**Backend & Database:** C#, ASP.NET Core, EF Core, Dapper, SQL Server, PostgreSQL.
 
+**Software Architecture:** Clean Architecture, Microservices, REST APIs, CQRS.
 
-</div>
+**Exploring:** Redis, RabbitMQ, YARP, Docker, CI/CD and AWS.
 
----
+**Featured Projects:**
+- **MalaBars** — A full-stack chocolate e-commerce platform.
+- **Integral** — A multi-tenant enterprise management platform built around microservices.
 
-### 01 / BREIF ABOUT ME
-
-Hi, Anees here — a .NET Full-Stack Software Developer | Engineer from Kerala, India. I turn product ideas into end-to-end web applications while exploring the engineering and architecture behind them.
-
-Frontend: JavaScript, React, Redux Toolkit, Tailwind CSS — responsive interfaces built for clarity, usability, and predictable state management.
-
-Backend & Database: C#, ASP.NET Core, EF Core, ADO.NET, Dapper, SQL Server, PostgreSQL — structured APIs, secure authentication, and relational data modeling.
-
-Architecture & Engineering: Clean Architecture, Microservices, RESTful APIs, and Event-Driven Architecture.
-
-Currently Exploring: Redis, RabbitMQ, YARP, Docker, CI/CD pipelines, and AWS cloud infrastructure.
-
-Featured Build: MalaBars — a full-stack chocolate e-commerce application spanning frontend and backend development.
-
-Currently Building: Integral — a multi-tenant enterprise SaaS platform focused on scalability, security, and distributed system architecture.
-
-I care less about quick hacks and more about how systems work, where they bend, and how to make them cleaner, stronger, and more maintainable.
+I believe good software isn't just about making things work — it's about making them reliable, maintainable, and meaningful.
 
 
 ---
