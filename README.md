@@ -1,6 +1,7 @@
  <div align="center">
 
 ## 01 / ABOUT ME
+
 Hey, Anees here — a Full-Stack Software Developer with a growing interest in backend engineering, distributed systems, and software architecture.
 
 I build with React on the frontend, .NET on the backend, and relational databases at the core.
